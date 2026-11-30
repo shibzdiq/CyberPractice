@@ -1,0 +1,30 @@
+# Збірка та проміжні файли .NET
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+publish/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio та Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Тимчасові файли та логи ОС
+*.log
+*.tmp
+*.bak
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
